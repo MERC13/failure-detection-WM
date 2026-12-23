@@ -8,6 +8,13 @@ simulation?
 
 **No, not yet — and this repo now says so precisely instead of quietly.**
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/repair-vs-random-dark.svg">
+  <img src="docs/figures/repair-vs-random-light.svg" alt="Search minus random edit, with 95% intervals. All eight deployable setups include zero. Only critic re-ranking with the true fault window is above zero, at +0.25 and +0.27.">
+</picture>
+
+*Each value is a replayed simulator result from [`PROGRESS.md`](PROGRESS.md).*
+
 A probe on the frozen encoder's latents finds real, verified information about **where** a policy
 went wrong (fault localization: AUROC 0.88–0.92, confirmed against a control that scores at
 chance). A learned critic *does* carry real signal about **which candidate edit is better**
